@@ -161,7 +161,33 @@ const yasas: SoftwareEngineer = {
 
 <br/>
 
-### `05 //` Live GitHub Telemetry
+### `05 //` Contribution Graph &amp; Live Telemetry
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YWanigaarachchi/YWanigaarachchi/3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YWanigaarachchi/YWanigaarachchi/3d-contrib/profile-gitblock.svg" />
+    <img alt="3D Isometric Contribution Graph" src="https://raw.githubusercontent.com/YWanigaarachchi/YWanigaarachchi/3d-contrib/profile-night-rainbow.svg" width="100%" />
+  </picture>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YWanigaarachchi&bg_color=090D16&color=94A3B8&line=7C3AED&point=06B6D4&area=true&area_color=7C3AED&title_color=F8FAFC&hide_border=false&border_color=1E293B&radius=14" width="100%" alt="Contribution Activity Graph" />
+</div>
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YWanigaarachchi/YWanigaarachchi/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YWanigaarachchi/YWanigaarachchi/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution Snake Graph" src="https://raw.githubusercontent.com/YWanigaarachchi/YWanigaarachchi/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</div>
+
+<br/>
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=YWanigaarachchi&show_icons=true&count_private=true&include_all_commits=true&bg_color=090D16&title_color=A78BFA&icon_color=06B6D4&text_color=CBD5E1&border_color=1E293B&border_radius=14" height="175" alt="GitHub Stats" />
@@ -179,22 +205,10 @@ const yasas: SoftwareEngineer = {
 
 <br/>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YWanigaarachchi&bg_color=090D16&color=94A3B8&line=7C3AED&point=06B6D4&area=true&area_color=7C3AED&title_color=F8FAFC&hide_border=false&border_color=1E293B&radius=14" width="100%" alt="Contribution Graph" />
-</div>
-
-<br/>
-
 <details>
-  <summary><b>🐍 View Contribution Activity Snake &amp; GitHub Trophies</b></summary>
+  <summary><b>🏆 View GitHub Trophies</b></summary>
   <br/>
   <div align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YWanigaarachchi/YWanigaarachchi/output/github-contribution-grid-snake-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YWanigaarachchi/YWanigaarachchi/output/github-contribution-grid-snake.svg" />
-      <img alt="Contribution Snake" src="https://raw.githubusercontent.com/YWanigaarachchi/YWanigaarachchi/output/github-contribution-grid-snake.svg" width="100%" />
-    </picture>
-    <br/><br/>
     <img src="https://github-profile-trophy.vercel.app/?username=YWanigaarachchi&theme=onedark&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="GitHub Trophies" />
   </div>
 </details>
